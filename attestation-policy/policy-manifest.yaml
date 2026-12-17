@@ -702,3 +702,456 @@ targets:
   added: '2026-12-17'
   sources:
   - e83dd1bdda6a52f9b4be9259ee7566346b517421
+- model: e4-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/5d1ac0e8c4e96ef230d24198286c3b80fc1106da7e485ee3e9e5ffb7abe10ef5fd44bef289c4e38cd647fe6a19f69537.toml
+  initdata_sha384: 5d1ac0e8c4e96ef230d24198286c3b80fc1106da7e485ee3e9e5ffb7abe10ef5fd44bef289c4e38cd647fe6a19f69537
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: e4-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/a5aa3de6e99e6f9c2b03d65384dc3dc1397dd821f8ce21d59a7789ff9aa4f4b8370c811ab5b5f284b58e16eacfb49609.toml
+  initdata_sha384: a5aa3de6e99e6f9c2b03d65384dc3dc1397dd821f8ce21d59a7789ff9aa4f4b8370c811ab5b5f284b58e16eacfb49609
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: e5f-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/563115fcf93e152f6ffcbcacd6b8b35d9e01aedcca21bfff842bb4a98dbd6554443aed8ccda7e1f36d021675386b5c12.toml
+  initdata_sha384: 563115fcf93e152f6ffcbcacd6b8b35d9e01aedcca21bfff842bb4a98dbd6554443aed8ccda7e1f36d021675386b5c12
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: e5p-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/9196b88fac778dd4c3b81f6062c7dd376a5010a08866d9ee3bcc72d9d62b87ac2332e587ed9b2cb1a50996401e65ec92.toml
+  initdata_sha384: 9196b88fac778dd4c3b81f6062c7dd376a5010a08866d9ee3bcc72d9d62b87ac2332e587ed9b2cb1a50996401e65ec92
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: r4f-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/4d52a75b0483c4238c5ee91670f77847a1d6dae4e25edc4503eab4ed2ba857f502189ad84dfb183adcb9a83dfef05c99.toml
+  initdata_sha384: 4d52a75b0483c4238c5ee91670f77847a1d6dae4e25edc4503eab4ed2ba857f502189ad84dfb183adcb9a83dfef05c99
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: r4f-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/3c8648f517cb600738667f061799491de5180d4fde66a29a4e495133203db6dabbcf840b54746e8da98a20f2012f1e35.toml
+  initdata_sha384: 3c8648f517cb600738667f061799491de5180d4fde66a29a4e495133203db6dabbcf840b54746e8da98a20f2012f1e35
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: r4p-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/094fed25be20c0e9e627ca41a61865a6172e46b64d11c58e9fd04ebf054f720957fdd9a7cb981e0c4a57dadfce047153.toml
+  initdata_sha384: 094fed25be20c0e9e627ca41a61865a6172e46b64d11c58e9fd04ebf054f720957fdd9a7cb981e0c4a57dadfce047153
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: r4p-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/38ea15e135087c7046ea09693bfac26b8fd72e0c54eb60c1966da79c1fe919824f3d5db12b8280fb4335957b45312df3.toml
+  initdata_sha384: 38ea15e135087c7046ea09693bfac26b8fd72e0c54eb60c1966da79c1fe919824f3d5db12b8280fb4335957b45312df3
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: r5f-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/07b67539cbf52277a036f649d7b4ff9fc7355d9d04ca1e562475248423774a872661088b9ee4bea699597a128e711f68.toml
+  initdata_sha384: 07b67539cbf52277a036f649d7b4ff9fc7355d9d04ca1e562475248423774a872661088b9ee4bea699597a128e711f68
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: r5p-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/b6610c1bb80def2836ef0974ef426a803f2dccfe476c511fe5a8aa523d4a9c3beeb638ff20447a92d230770754a62a78.toml
+  initdata_sha384: b6610c1bb80def2836ef0974ef426a803f2dccfe476c511fe5a8aa523d4a9c3beeb638ff20447a92d230770754a62a78
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: cvp4-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/e1669aa99da56d23966dcf20723c4dc6f8e74fac1cff04e7d597cf4b271a19f656fccf8793fcbe52f6666febe2d33c8b.toml
+  initdata_sha384: e1669aa99da56d23966dcf20723c4dc6f8e74fac1cff04e7d597cf4b271a19f656fccf8793fcbe52f6666febe2d33c8b
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: cat2508rws-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/ddcaf42043e8b40ba74a31e96b27f22a2d7f80665d5dc462545d78972e2f961fb63ab3276c9d797399ef615c65d1fca9.toml
+  initdata_sha384: ddcaf42043e8b40ba74a31e96b27f22a2d7f80665d5dc462545d78972e2f961fb63ab3276c9d797399ef615c65d1fca9
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: cat2508rws-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/36346d4aeaf14fa41ce3434da88ebbfb6ed0b6b70251fe7503fbff9ad0f2c2827b30d8ee876512e7728a9367cc4f72ab.toml
+  initdata_sha384: 36346d4aeaf14fa41ce3434da88ebbfb6ed0b6b70251fe7503fbff9ad0f2c2827b30d8ee876512e7728a9367cc4f72ab
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: cmp-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/d052ef4dcf240d6e4ea7f1438bb41698b37e1fe6ffbf9bac0e6e1ec831e8f7a640f8b1557ca6c3a0d8e304d46b8e6f7e.toml
+  initdata_sha384: d052ef4dcf240d6e4ea7f1438bb41698b37e1fe6ffbf9bac0e6e1ec831e8f7a640f8b1557ca6c3a0d8e304d46b8e6f7e
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: cmp-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/1440e82e11fb34f7d8c4ffb496a51fc68ee3f539fb2518dad06fc55f5340a4e3bf485fedb8c35d20d44e8b598e31b03e.toml
+  initdata_sha384: 1440e82e11fb34f7d8c4ffb496a51fc68ee3f539fb2518dad06fc55f5340a4e3bf485fedb8c35d20d44e8b598e31b03e
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: nmc2606-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/b8087b5c8b08b676403f5662e2ce6e64099dbd0b41b07ff1f0e8c3402c25d3d7e344d92ac25a85dd68d8dda8047435c5.toml
+  initdata_sha384: b8087b5c8b08b676403f5662e2ce6e64099dbd0b41b07ff1f0e8c3402c25d3d7e344d92ac25a85dd68d8dda8047435c5
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: nmc2606-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/b11e14ab8d58fd6521a30addcf4bd7302bd0cc379c92032e615ada0a966245c4a544d678da032681f6c0220a1389f749.toml
+  initdata_sha384: b11e14ab8d58fd6521a30addcf4bd7302bd0cc379c92032e615ada0a966245c4a544d678da032681f6c0220a1389f749
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw3-4b-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/6476cfcd37693d14b809a08182d6e0ed441969d2668c0c3f6153fcaf203934c2b35954ce15d575b3515cb1078fff5ed6.toml
+  initdata_sha384: 6476cfcd37693d14b809a08182d6e0ed441969d2668c0c3f6153fcaf203934c2b35954ce15d575b3515cb1078fff5ed6
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw3-4b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/10930a1a4385d04e372d18950f15e7938b94a9df1c8236954501c254e638df5cdae9fc48d2a3c0bbd4d0c3225b185841.toml
+  initdata_sha384: 10930a1a4385d04e372d18950f15e7938b94a9df1c8236954501c254e638df5cdae9fc48d2a3c0bbd4d0c3225b185841
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw3-4b-xl
+  provider: oci
+  machine_type: BM.GPU.B200.8
+  baremetal_spec:
+    kata_guest_digest: sha256:26f242804d23f4a86feba1d0e9ba4686758e8f644ee00869fa024616ec625ab9
+    gpus: 1
+    vcpus: 26.1
+    ram_gib: 386.25
+  initdata_file: initdata/3c300c3844c97628fc0a0bb5594d512b58f6b47825408a074d0aa624beb726f6d018f5475089d81e8ee1daf432eae63f.toml
+  initdata_sha384: 3c300c3844c97628fc0a0bb5594d512b58f6b47825408a074d0aa624beb726f6d018f5475089d81e8ee1daf432eae63f
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw3-5-4b-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/29408a3ac8580d216166fd7a875c676ce173b966f2b7125a9ddacc93a3f132aa7254ec9c8ba950e24108ba5441f3b3eb.toml
+  initdata_sha384: 29408a3ac8580d216166fd7a875c676ce173b966f2b7125a9ddacc93a3f132aa7254ec9c8ba950e24108ba5441f3b3eb
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw3-5-4b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/cd0f0dfe33c0bb0ac02dc29a91378782872c38d45134c02a39be05445c9c8080af887af7bbea0ac07fa8ae3fe476a2a2.toml
+  initdata_sha384: cd0f0dfe33c0bb0ac02dc29a91378782872c38d45134c02a39be05445c9c8080af887af7bbea0ac07fa8ae3fe476a2a2
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw3-5-35b-a3b-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/7640ddea20c68b74c19cc5823be5c6c22134622d818f8a8d8dfa3e75c46164056cb0fb45efa09815cd795c6c726e9d1d.toml
+  initdata_sha384: 7640ddea20c68b74c19cc5823be5c6c22134622d818f8a8d8dfa3e75c46164056cb0fb45efa09815cd795c6c726e9d1d
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw3-5-35b-a3b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/26c4e383162b16b860605795713598759de78238578acd5fdaf512fd85facad0a2b1f55f6db798c17ba81a0b02d18378.toml
+  initdata_sha384: 26c4e383162b16b860605795713598759de78238578acd5fdaf512fd85facad0a2b1f55f6db798c17ba81a0b02d18378
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw36-27b-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/f8a4bc9f214139695e30e118ac7099d4174a3b10daf06e0add288a7e0628620b907e32804b2d26f49938b79a0ad582b4.toml
+  initdata_sha384: f8a4bc9f214139695e30e118ac7099d4174a3b10daf06e0add288a7e0628620b907e32804b2d26f49938b79a0ad582b4
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw36-27b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/9b8b3856fcef61be528dd50bfa6c0457f6fbe3bfa8fe562a7eb8dfc71922e213ec2d2573c30760568392e9fb045f1932.toml
+  initdata_sha384: 9b8b3856fcef61be528dd50bfa6c0457f6fbe3bfa8fe562a7eb8dfc71922e213ec2d2573c30760568392e9fb045f1932
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw38-27b-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/36b93f8a8985882824b1e3affab3f4d3914a7debda02da0223b492fa684c0086e225c2afab0bb9a56c1031b8f91a7ed3.toml
+  initdata_sha384: 36b93f8a8985882824b1e3affab3f4d3914a7debda02da0223b492fa684c0086e225c2afab0bb9a56c1031b8f91a7ed3
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw38-27b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/434b361ddf8290ca3e6660ab27502daa28c7a222cb41ca5cc1afc8e7f1d8dff70df25391073ec98daaff2a5fb650fd85.toml
+  initdata_sha384: 434b361ddf8290ca3e6660ab27502daa28c7a222cb41ca5cc1afc8e7f1d8dff70df25391073ec98daaff2a5fb650fd85
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: qw4-35b-a3b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/8fa641130d09982b42bbe78bbfa24faa7510f9d227802088a4423803e9f484aa8f331c85ac3a5a88238d1c25bb692a01.toml
+  initdata_sha384: 8fa641130d09982b42bbe78bbfa24faa7510f9d227802088a4423803e9f484aa8f331c85ac3a5a88238d1c25bb692a01
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: mstr3-3b-r-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/74c1915244507ad8918be84c4548fe513231f67233f61b4280e54c05e4c0460daf798dc1a78674238c048e1bc11d114d.toml
+  initdata_sha384: 74c1915244507ad8918be84c4548fe513231f67233f61b4280e54c05e4c0460daf798dc1a78674238c048e1bc11d114d
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: mstr3-3b-r-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/aea9f5fd0b077301c497c1f48b502037ace998e49cf2ed8d73e33bcdb89dc7f763f8a4b5e1748626910c44f6cc62db37.toml
+  initdata_sha384: aea9f5fd0b077301c497c1f48b502037ace998e49cf2ed8d73e33bcdb89dc7f763f8a4b5e1748626910c44f6cc62db37
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: dvs2-24b-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/f841f4cfc804ad4b62ccb0dc6941d1022f66e8104a78c055feca8babb933160b74e061a2d2f362a6b65601f535f3a4f1.toml
+  initdata_sha384: f841f4cfc804ad4b62ccb0dc6941d1022f66e8104a78c055feca8babb933160b74e061a2d2f362a6b65601f535f3a4f1
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: dvs2-24b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/8564c5d122fce97f46a61b57a70523c9e1c01b910ebcf49bc68b6fd3e7af04342535a52720c2f265b8581fff5da5985e.toml
+  initdata_sha384: 8564c5d122fce97f46a61b57a70523c9e1c01b910ebcf49bc68b6fd3e7af04342535a52720c2f265b8581fff5da5985e
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: phi4m-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/2f4b9850dbfaf37fbc9f3b015bc7b428e8bd3814d7ef883e3da554744e3cfa6aeaf85b8bc3eec8312439bbd7c0e36707.toml
+  initdata_sha384: 2f4b9850dbfaf37fbc9f3b015bc7b428e8bd3814d7ef883e3da554744e3cfa6aeaf85b8bc3eec8312439bbd7c0e36707
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: phi4m-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/2db3102292eccae061b50285c6024c29d824a3f6a487d7999d0136c0eac5f266393a433421ac805a7a27b8d1394cf57c.toml
+  initdata_sha384: 2db3102292eccae061b50285c6024c29d824a3f6a487d7999d0136c0eac5f266393a433421ac805a7a27b8d1394cf57c
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: gm4-31b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/42c53fdf7085ed2381e1f617523d437f8259ab4500b2db62cf90dc55e00f144d6cff74b958da2644871b13e62b7dbddc.toml
+  initdata_sha384: 42c53fdf7085ed2381e1f617523d437f8259ab4500b2db62cf90dc55e00f144d6cff74b958da2644871b13e62b7dbddc
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: gm4-26b-a4b-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/215cbe9a68538f3f9fa14bf9d9c9123703dffec529e52d87d0983e3eecd292021ae822783a3c9f06d2b84d3805091b1d.toml
+  initdata_sha384: 215cbe9a68538f3f9fa14bf9d9c9123703dffec529e52d87d0983e3eecd292021ae822783a3c9f06d2b84d3805091b1d
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: gm4-26b-a4b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/4a9e98bfaec744cbabb437b6dddcff9b4eaed2cd99bb98e9d08bab4890ef6fce2486d0da8c9fc53a4224785eb0f039fa.toml
+  initdata_sha384: 4a9e98bfaec744cbabb437b6dddcff9b4eaed2cd99bb98e9d08bab4890ef6fce2486d0da8c9fc53a4224785eb0f039fa
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: gptoss20b-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/5d04e9776fb99ab1ae9646dbe54d0abf1af819b73212529309a5692d7524d35c76df19725c7a6aac2609c4f6b14021cb.toml
+  initdata_sha384: 5d04e9776fb99ab1ae9646dbe54d0abf1af819b73212529309a5692d7524d35c76df19725c7a6aac2609c4f6b14021cb
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: gptoss20b-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/e7ac8200bd7ab3d65bf9af5a046ef97750f364c9f5e1c6879e4b2a8bc40a0b64f83c5acd16887c1fc6ebfeadb3e66a6d.toml
+  initdata_sha384: e7ac8200bd7ab3d65bf9af5a046ef97750f364c9f5e1c6879e4b2a8bc40a0b64f83c5acd16887c1fc6ebfeadb3e66a6d
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: gptoss20b-sg-l-gcp
+  provider: gcp
+  machine_type: a3-highgpu-1g
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/0ecf4603da6e53da3c15264c0136f1a6d76718650e31dd3eaff60fc09281de6df17b7bf6b8599082ab80f86bdc6b1aef.toml
+  initdata_sha384: 0ecf4603da6e53da3c15264c0136f1a6d76718650e31dd3eaff60fc09281de6df17b7bf6b8599082ab80f86bdc6b1aef
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: gptoss20b-sg-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/2ce6f3dd370af149b0d7dc5a8710dde4e1f9c83012386fe642b42cc0bc6be3069a22a2256618f08f1338647a2099fd08.toml
+  initdata_sha384: 2ce6f3dd370af149b0d7dc5a8710dde4e1f9c83012386fe642b42cc0bc6be3069a22a2256618f08f1338647a2099fd08
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: ct2603-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/4d68cacf28f3ce63b86e9c358ab081134828ed92acd4901671a48e549cfb61d30880c4f89bc62455bc8ea8ba1dc93154.toml
+  initdata_sha384: 4d68cacf28f3ce63b86e9c358ab081134828ed92acd4901671a48e549cfb61d30880c4f89bc62455bc8ea8ba1dc93154
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: cta2605-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/eb4edba4f61eee9188191073080cb4c5f34fe54dca2135d7a8f6f609a7a6f2a8c1e92ac52de774151e383de85704bfe9.toml
+  initdata_sha384: eb4edba4f61eee9188191073080cb4c5f34fe54dca2135d7a8f6f609a7a6f2a8c1e92ac52de774151e383de85704bfe9
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
+- model: diarization-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/a4ab719303661577ea6edc5fc440a56166018f4bb90ffe6b13c0c69372fd439beccb26576d1c9726493337518f47d58d.toml
+  initdata_sha384: a4ab719303661577ea6edc5fc440a56166018f4bb90ffe6b13c0c69372fd439beccb26576d1c9726493337518f47d58d
+  added: '2026-12-17'
+  sources:
+  - 1c180423a89c9ef33923145f342c026ebda32666
