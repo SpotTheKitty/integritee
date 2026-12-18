@@ -712,6 +712,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: e4-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -722,6 +723,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: e5f-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -732,6 +734,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: e5p-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -742,6 +745,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: r4f-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -752,6 +756,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: r4f-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -762,6 +767,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: r4p-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -772,6 +778,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: r4p-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -782,6 +789,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: r5f-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -792,6 +800,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: r5p-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -802,6 +811,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: cvp4-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -812,6 +822,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: cat2508rws-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -822,6 +833,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: cat2508rws-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -832,6 +844,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: cmp-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -842,6 +855,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: cmp-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -852,6 +866,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: nmc2606-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -862,6 +877,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: nmc2606-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -872,6 +888,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw3-4b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -882,6 +899,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw3-4b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -892,6 +910,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw3-4b-xl
   provider: oci
   machine_type: BM.GPU.B200.8
@@ -905,6 +924,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw3-5-4b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -915,6 +935,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw3-5-4b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -925,6 +946,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw3-5-35b-a3b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -935,6 +957,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw3-5-35b-a3b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -945,6 +968,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw36-27b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -955,6 +979,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw36-27b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -965,6 +990,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw38-27b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -975,6 +1001,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw38-27b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -985,6 +1012,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: qw4-35b-a3b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -995,6 +1023,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: mstr3-3b-r-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -1005,6 +1034,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: mstr3-3b-r-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1015,6 +1045,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: dvs2-24b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -1025,6 +1056,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: dvs2-24b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1035,6 +1067,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: phi4m-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -1045,6 +1078,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: phi4m-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1055,6 +1089,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: gm4-31b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1065,6 +1100,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: gm4-26b-a4b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -1075,6 +1111,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: gm4-26b-a4b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1085,6 +1122,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: gptoss20b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -1095,6 +1133,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: gptoss20b-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1105,6 +1144,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: gptoss20b-sg-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -1115,6 +1155,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: gptoss20b-sg-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1125,6 +1166,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: ct2603-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1135,6 +1177,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: cta2605-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1145,6 +1188,7 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
 - model: diarization-l-azure
   provider: azure
   machine_type: Standard_NCC40ads_H100_v5
@@ -1155,3 +1199,14 @@ targets:
   added: '2026-12-17'
   sources:
   - 1c180423a89c9ef33923145f342c026ebda32666
+  - 33c90994a75881988dbd513d7090879440f162bf
+- model: p51-l-azure
+  provider: azure
+  machine_type: Standard_NCC40ads_H100_v5
+  peerpod_spec:
+    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
+  initdata_file: initdata/225843a7e02faf2b1db523fac5cabeadd82f183f9dd21548a3d9e82fb05bb499285e9cba5376944799a024bcb7709cce.toml
+  initdata_sha384: 225843a7e02faf2b1db523fac5cabeadd82f183f9dd21548a3d9e82fb05bb499285e9cba5376944799a024bcb7709cce
+  added: '2026-12-18'
+  sources:
+  - 33c90994a75881988dbd513d7090879440f162bf
