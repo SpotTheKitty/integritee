@@ -9,8 +9,6 @@ targets:
   initdata_sha384: 83dbb779e23fc008f33fb4978ba58d3e33a0843db81ad3e424f0db4f608ae226aa5933aa99d3618cb1da8951a7b98e8c
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: e4-l-azure
   provider: azure
@@ -21,8 +19,6 @@ targets:
   initdata_sha384: 9030bdac789e2e152eeed6bbbf373f9f61875fd6d56e166a54817f418998bc4709348d420a46d441546141c43cade4b5
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: e5f-l-azure
   provider: azure
@@ -33,8 +29,6 @@ targets:
   initdata_sha384: 31b7227a06190d2d773a6507fd450d3d80f84a957acf5c360e7851bab035cafd079e28aab9b4d7fbaa0a8647e15ab232
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: e5p-l-azure
   provider: azure
@@ -45,8 +39,6 @@ targets:
   initdata_sha384: f7df14016bfca3e8145773e3f322209890d8c0d67c59b1f048cea7b978d52210da30b0ab54882ebcf38b79d8fd668d96
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r4f-l-gcp
   provider: gcp
@@ -57,8 +49,6 @@ targets:
   initdata_sha384: 95c032719e2506477fb6eb34847cdef828d81528b373cd91b662c6c9ab13f796dba50d65e9ed996b49c885be89eaf82a
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r4f-l-azure
   provider: azure
@@ -69,8 +59,6 @@ targets:
   initdata_sha384: 8a5e4ede4f53544411c56d690c6d1c8f81a6f36d728b5bf30b0c716efa4eb87e3506672ad0c9083f873dc0955cd7f24b
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r4p-l-gcp
   provider: gcp
@@ -81,8 +69,6 @@ targets:
   initdata_sha384: 1105d8315f3dd501d4ecd16a68fa80eed97adbcba1a60e5c7b146d15fd78c5e29054ff830c8213f8c5e2e13a829567d4
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r4p-l-azure
   provider: azure
@@ -93,8 +79,6 @@ targets:
   initdata_sha384: f39e6e89dedb69b3bdbf79298ed5e413561954ae2c2cf5b36e324ae798a2c225edfd6927845242ad71bf2f741631253f
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r5f-l-azure
   provider: azure
@@ -105,8 +89,6 @@ targets:
   initdata_sha384: e785c2cbc06d141bc78c932dd3dae99935caccc7fc257c0c5e5d9eb945dc731afbc43846fdb68d930802885dc9756b40
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r5p-l-azure
   provider: azure
@@ -117,8 +99,6 @@ targets:
   initdata_sha384: 4a93da70e4426d223455fedc572b12764dfc41120eded3524487f1ae4135b6e60c565c24d27aeb6976800a71cec6f39f
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cvp4-l-azure
   provider: azure
@@ -129,8 +109,6 @@ targets:
   initdata_sha384: 04208a795dbd009a3b8b21f2bd375197fdbdfe1bc93565243bc4dfeba3ad9a0c0a160a58c7544e62d9353a2d5e1171cf
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cat2508rws-l-gcp
   provider: gcp
@@ -141,8 +119,6 @@ targets:
   initdata_sha384: a98ce397618227654de4835acc9dc3964b585f00d22d48b9365d951ba3601b32bc859d13eefadbcd91ca58451d723653
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cat2508rws-l-azure
   provider: azure
@@ -153,8 +129,6 @@ targets:
   initdata_sha384: b6741dd210beeb08a255ea3daae97218a481d30fe4cb5ed3a7aa89178fcbf07e59db67fc96b30e7fa23398f41160d4da
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cmp-l-gcp
   provider: gcp
@@ -165,8 +139,6 @@ targets:
   initdata_sha384: 5d6b5c3e64b0c507b46a737d911801c85d59244f0ef825332236d5443fd068a53bf328f9abe3deee3cf2d693a0abf525
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cmp-l-azure
   provider: azure
@@ -177,8 +149,6 @@ targets:
   initdata_sha384: 0f842404dee63798aa118ebe6752999101fe690a044d09a054880b05ef5c781d5ba64f33b9abcc314429bec3d860d879
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: p51-l-azure
   provider: azure
@@ -189,8 +159,6 @@ targets:
   initdata_sha384: 59ff13e8bfb3a2920de56ab67b3832c8166c81f7cff0b30f0d938baf8da30702a5ce9c0eb50b8b08708502e87d2a698b
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: nmc2606-l-gcp
   provider: gcp
@@ -201,8 +169,6 @@ targets:
   initdata_sha384: ec9f7d79b1676f3c7866a1094231a490070458148c7eb6b90660230b8008afbb74f509f35a15f6fdc540be56418747ad
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: nmc2606-l-azure
   provider: azure
@@ -213,8 +179,6 @@ targets:
   initdata_sha384: ad8d3152cdd77724a1e0013ecb070cccc8ed8b2e9276b09a8a5189436edbd28179caeff6187b1b4b20c8e55a50b2c4a6
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-4b-l-gcp
   provider: gcp
@@ -225,8 +189,6 @@ targets:
   initdata_sha384: e4fb42b45955e51534292767f8249180839fa65ac5e0ac3016b9497e544e6dd09a30284142de637aa750e98c6168f846
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-4b-l-azure
   provider: azure
@@ -237,8 +199,6 @@ targets:
   initdata_sha384: af3268d937a7a3f3df4b610f0ca058266a9ee7c7ff5acc8c49838ad9e16134a332b8916f36d5d0a750a873a07aca67c0
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-4b-xl
   provider: oci
@@ -252,8 +212,6 @@ targets:
   initdata_sha384: 3aac90a021e5880efe441d146878997909e478cb53b9e2ebd086a2c4201c4bb84f33e4458b5a56c02a5d1d57816b467d
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-5-4b-l-gcp
   provider: gcp
@@ -264,8 +222,6 @@ targets:
   initdata_sha384: a9237ad3cb6c5b5d84c0768609d2c541c346f29a7cc1a626c483a54f3a672acd29adff3ec240b7af55af9192fefa3b2d
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-5-4b-l-azure
   provider: azure
@@ -276,8 +232,6 @@ targets:
   initdata_sha384: e99499f46bf24a029324dcecae8063c6c4c7fc1f323240aa200d4af1875ae6219f57742c04d65c0483b465099d9c02cd
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-5-35b-a3b-l-gcp
   provider: gcp
@@ -288,8 +242,6 @@ targets:
   initdata_sha384: a4fadf6e0239f6933b410e1e56a57738f83043a1c20ea542cbcdf5bf7a97914e0198a775a3d2bf5d8e0ac8674b5fdfa9
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-5-35b-a3b-l-azure
   provider: azure
@@ -300,8 +252,6 @@ targets:
   initdata_sha384: a961b66bb9fa2af6c18b58e5a6ae6a284be24105b9b86ac9bd3c394fd333c964176de6bc497622cc48626fac4e2ecb65
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw36-27b-l-gcp
   provider: gcp
@@ -312,8 +262,6 @@ targets:
   initdata_sha384: 8adf2336a9e41e54a20fbe370d7e519f2b78fcef0468343d6c0f7ec3db74237f4dffd8e262ad60725e526965805f77fc
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw36-27b-l-azure
   provider: azure
@@ -324,8 +272,6 @@ targets:
   initdata_sha384: f67c31a62bc4e6636959347aefb37a1c396383850f5b0883378fdbe75f5c0de8661d40a19d6cd058de3438d07f425bc4
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw38-27b-l-gcp
   provider: gcp
@@ -336,8 +282,6 @@ targets:
   initdata_sha384: 460d501b2bbbb5cc02ed19757822f20c5965f9cf576c83db9c92fb9624020a8f69347c239b036e57be48c6a68c1dcc10
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw38-27b-l-azure
   provider: azure
@@ -348,8 +292,6 @@ targets:
   initdata_sha384: bdf7ea0497e5eee5ae51b6bc3d87d55d9186ee92d6a3133ad1e5ce34da42d8a4718d40326da334fd2dd9b81f04f35b0c
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw4-35b-a3b-l-azure
   provider: azure
@@ -360,8 +302,6 @@ targets:
   initdata_sha384: 78474f2b473f75b8be9e623374e8b7235dfe7fd32f6c61a29be61bc04048796efa3acf1f4e0ba77492f200394bb69032
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: mstr3-3b-r-l-gcp
   provider: gcp
@@ -372,8 +312,6 @@ targets:
   initdata_sha384: f11291b8714c6b217f3c7f233f22341fdce647e435dc698045ad0aa6bed9fe87dca010aa65d592f95c2bdba84b395c91
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: mstr3-3b-r-l-azure
   provider: azure
@@ -384,8 +322,6 @@ targets:
   initdata_sha384: 5243c9fca1448f1d051636ffc0d52ec23e22cbbeae60dd9563b4aef317a9c94b171ffddb1aacbcbb482ef37420ec4316
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: dvs2-24b-l-gcp
   provider: gcp
@@ -396,8 +332,6 @@ targets:
   initdata_sha384: 973a079732652cd842e6c24e4aedaaebd09a2abdaade0f4c0171a1f0a1409119dca5a8357c5994b8ed80971259ac828a
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: dvs2-24b-l-azure
   provider: azure
@@ -408,8 +342,6 @@ targets:
   initdata_sha384: 849001cc86d8922574454c266d7efd75d18bef2ed65abf076a7cac4a7d50162336783ee8e5ec2013c6d4e71ee7fe6d51
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: phi4m-l-gcp
   provider: gcp
@@ -420,8 +352,6 @@ targets:
   initdata_sha384: 95aa51f06530d66fcad8148000dd94bc71d3b77a4a27d90ddb95b4a5b8f77db88f5fd094cc4e6e486e2abef8332ab51b
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: phi4m-l-azure
   provider: azure
@@ -432,19 +362,7 @@ targets:
   initdata_sha384: 05e0bc300f1a45f081fea54fbd562ab97552a780d79c38d0142ba6e69e0a8bb275e54a39f0020b0d626cbbfe5a638a9e
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
-- model: gm4-31b-l-azure
-  provider: azure
-  machine_type: Standard_NCC40ads_H100_v5
-  peerpod_spec:
-    podvm_image_tag: podvm-ubuntu-release-0-3-1-cohere-2
-  initdata_file: initdata/2d096fc251b9c43e041db9008436b9644c271a78c6b1fa6ed272de97dc2b76eecc4e106ad9eec00f9f319d6cfb5e96db.toml
-  initdata_sha384: 2d096fc251b9c43e041db9008436b9644c271a78c6b1fa6ed272de97dc2b76eecc4e106ad9eec00f9f319d6cfb5e96db
-  added: '2026-12-22'
-  sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
 - model: gm4-26b-a4b-l-gcp
   provider: gcp
   machine_type: a3-highgpu-1g
@@ -454,8 +372,6 @@ targets:
   initdata_sha384: a36a8f2bf3dbcca5364af56cee3e30a26b3fb4b106ced2cae0cdc25c1c63e2e426e72c75a2c7ef18c943a0f31bbb20ee
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gm4-26b-a4b-l-azure
   provider: azure
@@ -466,8 +382,6 @@ targets:
   initdata_sha384: e61ea986ad9e936459c886f918b5f40de9ca93446cf6fe6633188457e7f4212c68a5a00f80a41c52163e2ce2717c8915
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gptoss20b-l-gcp
   provider: gcp
@@ -478,8 +392,6 @@ targets:
   initdata_sha384: eede5a590cc7c07359dc888b57b1c14cde85bfb1861721c4f931c5b1e9cb8a084dbaebb43f86d07faad688c72c6c689b
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gptoss20b-l-azure
   provider: azure
@@ -490,8 +402,6 @@ targets:
   initdata_sha384: 17524e24ed75407cd7bd09f5d23f2b0ae8780d71a105b60993413c9ac8342fae1f50cd0d389166364cf985a4b35f07eb
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gptoss20b-sg-l-gcp
   provider: gcp
@@ -502,8 +412,6 @@ targets:
   initdata_sha384: 1ebc857771e3dc6bac144d3c9dcdce51866a3d95f95eba96738b733636d24c63e44486144cbde241b3d2b00be5ad909c
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gptoss20b-sg-l-azure
   provider: azure
@@ -514,8 +422,6 @@ targets:
   initdata_sha384: 0709db6e5182e51017e43128f8195c0e2d356d30b0e0a8da62ed64a69577296fff7a9dd4fb27febe1292903eb8f2f070
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: ct2603-l-azure
   provider: azure
@@ -526,8 +432,6 @@ targets:
   initdata_sha384: f30c42285dea046d8e33a195a0e3f6eb2ff5725f562bf83f827037579b9875d7e9baee35d1cde535140d05509a017bc7
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cta2605-l-azure
   provider: azure
@@ -538,8 +442,6 @@ targets:
   initdata_sha384: c8fc424a8a2fd7719158462a04bb3b7da43b724d49794484bac8929cfcb7cceba76252c9fb13c7b06f90c974837845c4
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: diarization-l-azure
   provider: azure
@@ -550,8 +452,6 @@ targets:
   initdata_sha384: bc8926c44b7de2aeb1db4d1bcd2a6c7b7f788b3b104f845254e9770a2c41745369694a5c4c1638f3b92a606a1fbadd6c
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: dsv41f1214-xl
   provider: oci
@@ -565,8 +465,6 @@ targets:
   initdata_sha384: fd85877e1c757c013cb7af92b91e00b50f2b9c34bb9305cdcab842ae162549d99a9284b3e873ff16a4b6642cbf5ec9a3
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gm4-31b-xl
   provider: oci
@@ -580,8 +478,6 @@ targets:
   initdata_sha384: 9b150bd9631e5712b7a5efaf7ae61893c55b44ea34b30b55c28f0064fc8676827b6eae766aae800c04a18e6be5368b3d
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gptoss20b-xl
   provider: oci
@@ -595,8 +491,6 @@ targets:
   initdata_sha384: 10f067299ad5494322f73a3b05bed46da9344751e40364c540f22dcf9881c2eeef4d10c3a46e8e0589d1097deaaabe35
   added: '2026-12-22'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: e4-xl
   provider: oci
@@ -610,8 +504,6 @@ targets:
   initdata_sha384: 0cc60b9dd3aa0aa8e663e07153e60b26230cfa4d34966806a0f6075a3b88840810ab833b515a1bd644603fc873444180
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: e5f-xl
   provider: oci
@@ -625,8 +517,6 @@ targets:
   initdata_sha384: 16a63a4e861286362faf80472d67b24f780a70ef169dbdabb89bdaec37fb3326c219b3a81e0d9e7da0e025cc59c1313a
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: e5p-xl
   provider: oci
@@ -640,8 +530,6 @@ targets:
   initdata_sha384: 2dd9b319279e411533bed1b3bef064853c3d10b2aef4673ad2b8fe9e24414ecc68c08c51e47a249818085380f7798034
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r4f-xl
   provider: oci
@@ -655,8 +543,6 @@ targets:
   initdata_sha384: 29bb71e02fd67258a5334da29ecc5ed6f1abd3d1cefbf10ae34504921d17551e39d17ccde73bafeb00d7709096d1dd75
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r4p-xl
   provider: oci
@@ -670,8 +556,6 @@ targets:
   initdata_sha384: 1c83fb6ae7f879097af738114457a90262e738ca7515e50d70f4a4ee6aeffca0351865d8892865e41325154a42a6cf66
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r5f-xl
   provider: oci
@@ -685,8 +569,6 @@ targets:
   initdata_sha384: 08c66e378905942510f202bf400cf4616f05b565fc8886cefa679038b68e1c807eaf50cee15668d24b0256ebc2c94417
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: r5p-xl
   provider: oci
@@ -700,8 +582,6 @@ targets:
   initdata_sha384: 62c7ad717810aa2bfc748a0d740e211411bf74d057d0185897092c379938f37676bc2e2b2382a6d84abe2d184ac94543
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cvp3-xl
   provider: oci
@@ -715,8 +595,6 @@ targets:
   initdata_sha384: 2386e4d8d5a9781504b25af818b67516412453f399ebed9339fbdccfbf7afe0c254f665eb13584a74b22bbaa40ba07a6
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cvp4-xl
   provider: oci
@@ -730,8 +608,6 @@ targets:
   initdata_sha384: e4b2bd82fdd980cf583880cec6351be2d550a2a1a967533a6be75e6bf3a26cd593b838651c00b9c4954b47f1c783d5d7
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: ca2503-xl
   provider: oci
@@ -745,8 +621,6 @@ targets:
   initdata_sha384: a66dd16ca545a7147854197605c08e77cf32e4b050aadb0faa483c78ca6632ce832d890b59f553f8b65aa09831d2e04e
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: car2508-xl
   provider: oci
@@ -760,8 +634,6 @@ targets:
   initdata_sha384: 16ef7db7657f035c0de9110b7038b6fce4214f5e23e529ba8da2c5642609d42063ae42cbc296208b1b5045d8b38dca85
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cav2507-xl
   provider: oci
@@ -775,8 +647,6 @@ targets:
   initdata_sha384: 088c801e12fa0c47d7bd0dea9c8f7aa1c751f46c8d87bc3c75a57fb00e3c0c7036843caf919ec0752c7376d2c64de398
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cat2508-xl
   provider: oci
@@ -790,8 +660,6 @@ targets:
   initdata_sha384: 21ae077da2a4b49049622e925d5f3b7b666bcee45d47d4472c55f17d3be0e03bec76ea6d5ab06db325859663530b9a25
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cmp-xl
   provider: oci
@@ -805,8 +673,6 @@ targets:
   initdata_sha384: e2dd5618beb4bd1279f9f3ed0953770cd4932658f67cf3fae708c838b339ed204e9052d9dafc3661c6ef572f7e43e1eb
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: p51-xl
   provider: oci
@@ -820,8 +686,6 @@ targets:
   initdata_sha384: fa3246aad04002a737f46d1fdbba22685d1f1b8313256e5c078915812da0b783ba0eadb341136d6544d23e1d8c22d93d
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: c4nl2601-xl
   provider: oci
@@ -835,8 +699,6 @@ targets:
   initdata_sha384: 1014eee25ae52922c3b8a476f9cb416fed7df211df650fcba68180c9aa4aa6b62b33b75f5c1ee41e1789b495c7001312
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: nmc2606-xl
   provider: oci
@@ -850,8 +712,6 @@ targets:
   initdata_sha384: e366f58c0091ab67e057a0a5c623a786d582f0e25e3d490f06c579c066db8626aeb80361f6317d6854314503e49c6b2d
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: nst2609-xl
   provider: oci
@@ -865,8 +725,6 @@ targets:
   initdata_sha384: 607fa854f776e76d0dbb460fcd55cac2d3ba2281c91511cf898040455d258f44904681ded19ad0daf44b1257d318644e
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-5-4b-xl
   provider: oci
@@ -880,8 +738,6 @@ targets:
   initdata_sha384: f620bde5d68a437b21c8b0d37d99e7ea3dc9f0e3b0bff96cb31d9d3839d174857043545eb110d4c0a582b801c5af8a27
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw3-5-35b-a3b-xl
   provider: oci
@@ -895,8 +751,6 @@ targets:
   initdata_sha384: ec9dec1c38cde7b71a4e61e93047daa492ac4c42ab31b8fe4d1d9877f977cdf760cf02e3c3640fbf9930f437d8f13c19
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw36-27b-xl
   provider: oci
@@ -910,8 +764,6 @@ targets:
   initdata_sha384: 9339c26727f593f021d613c8c30c899129b3b09c6bcb45017ef2258a9e37e014226724c22f19c6a3f769842d5be7eb57
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw38-27b-xl
   provider: oci
@@ -925,8 +777,6 @@ targets:
   initdata_sha384: 86bca59cd014ea0771d0414ff3135d166dfeb362107a46365ef93f6a7cb102c08e4de800b86e677819f47dafae635ad9
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: qw4-35b-a3b-xl
   provider: oci
@@ -940,8 +790,6 @@ targets:
   initdata_sha384: 19e104dc6b0f6d4377a751739da47d2a9b989418d30ab1cae21c1f0f16182474268ac90bb954afe5e65debd99fdd60c4
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: n3u-xl
   provider: oci
@@ -955,8 +803,6 @@ targets:
   initdata_sha384: bd42f710186a249851f80ca5744546d536c45ce6baad7295e293c8e7a5254f78c48f97d4cd3bd62286b6f3a169cd190e
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: mstr3-3b-r-xl
   provider: oci
@@ -970,8 +816,6 @@ targets:
   initdata_sha384: 23b2d78dcfb86263af53c9f419b108cf0aaba6909cf1beb41b92c9d7187f3731a42a5fb7a3017991b883c5abd2e501db
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: dvs2-24b-xl
   provider: oci
@@ -985,8 +829,6 @@ targets:
   initdata_sha384: 823a37ecae551ea1b52e7cad703d998d0a4f3693329930c7b49ecf705f607cc0107de344f90bd153591e180b2b6d36af
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: dsv4f0423-xl
   provider: oci
@@ -1000,8 +842,6 @@ targets:
   initdata_sha384: 27d77cc83f15f8cf299c18504c28af73c2125f061e22300f15193eeebf9f8c72c4e0018399e101b766a351794c801d8f
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: dsv4f0731-xl
   provider: oci
@@ -1015,8 +855,6 @@ targets:
   initdata_sha384: 122469afccc5e0765d60fe8f16c95d5eb4edc06dea26103ee1bf8638ad9a82f64cdbd44859e64f5405e902ad355cdeee
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: dsv41f-xl
   provider: oci
@@ -1030,8 +868,6 @@ targets:
   initdata_sha384: e6d6f78af47bbae07c1ac9d9020e80d81cef35a9f4db3ecee66b6956dc64efc1028e612bbe000341ddcf495df7aa7359
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: glm53f-xl
   provider: oci
@@ -1045,8 +881,6 @@ targets:
   initdata_sha384: b0fdc146bde9b44c3760dd89e3fff1197e31f1d7248e09c97bc15ee6782ae610016ca1a71990ebba9b286ccf3772640c
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: mm26f-xl
   provider: oci
@@ -1060,8 +894,6 @@ targets:
   initdata_sha384: 234b19f7e2d6d45be301bfce1a59d85c7bb71d49e206fa27644f5810a6499ecd5bc64396f19d8c36cdf79d5bc3769d5a
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: mm26p-xl
   provider: oci
@@ -1075,8 +907,6 @@ targets:
   initdata_sha384: 4da91e4de5670f5d3fac8de8b04f68d83d2648f1ce4bf04d8015b3172fd80ff921ec3cb0cb13eb2e17440b42a41455bd
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: phi4m-xl
   provider: oci
@@ -1090,8 +920,6 @@ targets:
   initdata_sha384: e3cea934d395119b3bb59d022cb859e0638ee2cb4ed025663c0a33b3887572386572c83f1822dc3d4c83129c831d408a
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gm4-26b-a4b-xl
   provider: oci
@@ -1105,8 +933,6 @@ targets:
   initdata_sha384: 480eeb1f9c9d34d56374c0e029d70c044fe00300c521eb1bc4532298d230a09836e5021545d62aba4e8ba10eaa32fcce
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: tgm-27b-xl
   provider: oci
@@ -1120,8 +946,6 @@ targets:
   initdata_sha384: a7a2511d0f8d554a0ff35d0ebf526cfaa8b05611ae8fa508c91b78e22907b40b46b675404c8ce097a829fc60740d19a0
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: tgm-4b-xl
   provider: oci
@@ -1135,8 +959,6 @@ targets:
   initdata_sha384: e69d9343f60ee07c8042967f77d82cb279a8d2aa7ba7d5a00520af189f96dbd7819c1e32179a7e50708af0ca3f5b0c2a
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: tgm-12b-xl
   provider: oci
@@ -1150,8 +972,6 @@ targets:
   initdata_sha384: 02e2a61a1ffa2976162bbc2d8acc9c83d1d774148c03a45840c958b7cfe710ad86738420014ae394c6db01d4a281368f
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gptoss20b-sg-xl
   provider: oci
@@ -1165,8 +985,6 @@ targets:
   initdata_sha384: d8c7e1f06c76b1d8aa467c37db3fa271394baa39a0c9cea78479a1ff8db5fc85699eb4e3bbee636e8c67e34533596ac8
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: ct2603-xl
   provider: oci
@@ -1180,8 +998,6 @@ targets:
   initdata_sha384: 70713eaa154263a2553a90ba2cae5b9dbd5be9f406e0ae0249eaf5a10c9f51bd42396b17dfa84ca945a0ceee5429ee48
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: cta2605-xl
   provider: oci
@@ -1195,8 +1011,6 @@ targets:
   initdata_sha384: 464b6a31208cf2f36127f4bffeb1367ad125071302d54f2060b282914d57ca0d2091ef71f40fa9b408ee72db627c9ecf
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: ct-2-0-nano-xl
   provider: oci
@@ -1210,8 +1024,6 @@ targets:
   initdata_sha384: 7c011a0ff12249182b94d3780bff63bd02a6eea11738e497097b5688969f8aeebe6421a75af1453dedc347b62dac93d9
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: ct-2-0-xl
   provider: oci
@@ -1225,8 +1037,6 @@ targets:
   initdata_sha384: eb03d35685b37ac85b4783c8d7bdd301a4888a512f74e92605b3c617a501cd2f5f37a4a7f11fe1440446653c45c239b5
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: diarization-xl
   provider: oci
@@ -1240,8 +1050,6 @@ targets:
   initdata_sha384: 0cf9010bf6ac558cfe754dc3c70f5604efab86be89bd667eb6509b150487c11f11c4264fd5a7f14b78cbb4dda9d8e17e
   added: '2026-12-23'
   sources:
-  - bf077bf20af87659dd47a3428c3ffe853e12f9bb
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: gm4-31b-l-azure
   provider: azure
@@ -1252,7 +1060,6 @@ targets:
   initdata_sha384: 3a390490351954f36b24ddd3d77b1d2511788020b000dd6e8f844e5e1ec1ad6a55538deece59af14b38fe2d51cb7d7cf
   added: '2026-12-23'
   sources:
-  - b943c938edcb2be4edc904a1e6e60736b5bfc640
   - c80a507b2e69fbdb011c64e0f18c33a70acf244c
 - model: e3p-xl
   provider: oci
